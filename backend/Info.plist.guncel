@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Kamera İzni -->
+	<key>NSCameraUsageDescription</key>
+	<string>Kozmetik ürünlerinin fotoğrafını çekmek için kamera erişimi gerekiyor</string>
+	
+	<!-- Fotoğraf Galerisi İzni -->
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Kozmetik ürünlerinin fotoğrafını seçmek için fotoğraf galerisi erişimi gerekiyor</string>
+	
+	<!-- HTTP İzinleri (Geliştirme için - Test amaçlı) -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	
+	<!-- VEYA sadece belirli IP'ye izin ver (Daha güvenli) -->
+	<!--
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSExceptionDomains</key>
+		<dict>
+			<key>192.168.1.49</key>  <!-- Mac'inizin IP'sini yazın -->
+			<dict>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<true/>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+			</dict>
+		</dict>
+	</dict>
+	-->
+</dict>
+</plist>
+
+
+
+
+
+

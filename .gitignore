@@ -1,0 +1,6 @@
+# Python
+backend/venv/
+__pycache__/
+
+# Mac
+.DS_Store
